@@ -27,3 +27,7 @@ Open `site/index.html` in a browser, or serve the folder with any static server.
 > the mug. Smooth on a phone, and everything stays still for people who turn off motion.
 
 Shop: https://www.etsy.com/shop/GaerGuides
+
+## License
+
+The code and the skill are MIT licensed. The GaerGuides name, goldfish logo and characters are not.
